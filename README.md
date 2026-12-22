@@ -65,6 +65,9 @@ The Excel dashboard presents:
 
 ## Project Files
 The Excel workbook is available in this repository.
+### Management Report
+
+[View Management Report (PDF)](Retail_Sales_Management_Report.pdf)
 
 ## Author
 **Abhishek Parihar**
