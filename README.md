@@ -67,7 +67,7 @@ The Excel dashboard presents:
 The Excel workbook is available in this repository.
 ### Management Report
 
-[View Management Report (PDF)](Retail_Sales_Management_Report.pdf)
+[View Management Report (PDF)](Retail_Sales_Management_Report.pdf2.pdf)
 
 ## Author
 **Abhishek Parihar**
