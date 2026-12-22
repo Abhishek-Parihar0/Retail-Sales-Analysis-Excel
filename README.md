@@ -53,6 +53,7 @@ The workbook includes raw data, cleaned data, business metrics, Pivot Tables, an
 - High Value and Regular Orders were equal in number.
 
 ## Dashboard
+![Retail Sales Performance Dashboard](Sales_Dashboard.png)
 The Excel dashboard presents:
 - Total Revenue
 - Total Orders
